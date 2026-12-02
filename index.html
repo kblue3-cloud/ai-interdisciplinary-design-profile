@@ -16,8 +16,9 @@
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="active" href="index.html">Index</a>
-        <a href="album.html">Album cover</a>
-        <a href="studio.html">Week 4 studio</a>
+        <a href="album.html">Orange Blood</a>
+        <a href="studio.html">Future Studio</a>
+        <a href="pattern-pop/week3.html">Pattern Pop</a>
       </nav>
     </header>
 
@@ -31,7 +32,7 @@
         </h1>
         <div class="hero-footer">
           <p class="display-name">Kylie Blue</p>
-          <p class="hero-intro">Two studies in image-making and spatial design—connected by a playful, human-directed approach to AI.</p>
+          <p class="hero-intro">Three studies across image-making, spatial design, and interaction—connected by a playful, human-directed approach to AI.</p>
         </div>
       </section>
 
@@ -39,13 +40,29 @@
         <div class="section-heading page-shell">
           <p class="section-number">01 / PLAYGROUND</p>
           <h2 id="monster-title">MEET THE<br />STUDIO CREATURES</h2>
-          <p>Explore the crowd. Select a creature to wake it up.</p>
+          <p>Wake each creature, learn its name, and complete the studio crew.</p>
+        </div>
+
+        <div class="creature-collection page-shell" aria-label="Studio creature collection">
+          <div class="collection-status">
+            <span>Creature archive</span>
+            <strong><span data-found-count>0</span> / 5 FOUND</strong>
+          </div>
+          <ol class="collection-list">
+            <li data-creature-token="harold"><span>01</span><strong>???</strong></li>
+            <li data-creature-token="bob"><span>02</span><strong>???</strong></li>
+            <li data-creature-token="seth"><span>03</span><strong>???</strong></li>
+            <li data-creature-token="bethany"><span>04</span><strong>???</strong></li>
+            <li class="is-secret" data-creature-token="cherry"><span>05</span><strong>LOCKED</strong></li>
+          </ol>
+          <div class="collection-unlock" data-collection-unlock aria-live="polite">Find the first four to reveal the studio secret.</div>
+          <button class="collection-reset" type="button" data-collection-reset hidden>Reset collection</button>
         </div>
 
         <div class="monster-stage" data-monster-stage>
           <p class="monster-message" aria-live="polite">THEY ARE WATCHING.</p>
 
-          <button class="monster monster-one" type="button" data-message="COLOR LIVES INSIDE THE WORK." aria-label="Wake the one-eyed shaggy monster">
+          <button class="monster monster-one" type="button" data-creature-id="harold" data-name="HAROLD" data-message="COLOR LIVES INSIDE THE WORK." aria-label="Discover Harold, the one-eyed shaggy monster" aria-pressed="false">
             <svg viewBox="0 0 280 290" role="img" aria-hidden="true">
               <path class="monster-fill" d="M52 251c-19-26-24-64-9-95 9-18 20-31 40-42-8-25 3-54 29-67 29-14 64-2 76 27 31 0 58 26 57 60 19 20 24 49 10 77-19 38-62 54-104 48-37 19-76 15-99-8Z"/>
               <path class="monster-line" d="M52 251c-19-26-24-64-9-95 9-18 20-31 40-42-8-25 3-54 29-67 29-14 64-2 76 27 31 0 58 26 57 60 19 20 24 49 10 77-19 38-62 54-104 48-37 19-76 15-99-8Z"/>
@@ -57,7 +74,7 @@
             </svg>
           </button>
 
-          <button class="monster monster-two" type="button" data-message="THE DESIGNER STILL DECIDES." aria-label="Wake the long-tongued monster">
+          <button class="monster monster-two" type="button" data-creature-id="bob" data-name="BOB" data-message="THE DESIGNER STILL DECIDES." aria-label="Discover Bob, the long-tongued monster" aria-pressed="false">
             <svg viewBox="0 0 300 300" role="img" aria-hidden="true">
               <path class="monster-fill" d="M58 236c-36-40-29-109 6-143 18-18 44-28 69-25 17-28 59-30 83-6 18 18 20 45 11 66 26 22 34 63 16 94-31 53-139 69-185 14Z"/>
               <path class="monster-line" d="M58 236c-36-40-29-109 6-143 18-18 44-28 69-25 17-28 59-30 83-6 18 18 20 45 11 66 26 22 34 63 16 94-31 53-139 69-185 14Z"/>
@@ -72,7 +89,7 @@
             </svg>
           </button>
 
-          <button class="monster monster-three" type="button" data-message="LOOK CLOSER. THEN LOOK AGAIN." aria-label="Wake the three-eyed monster">
+          <button class="monster monster-three" type="button" data-creature-id="seth" data-name="SETH" data-message="LOOK CLOSER. THEN LOOK AGAIN." aria-label="Discover Seth, the three-eyed monster" aria-pressed="false">
             <svg viewBox="0 0 300 300" role="img" aria-hidden="true">
               <path class="monster-fill" d="M47 236C17 197 31 146 65 121 52 83 79 47 116 50c23-30 72-22 86 14 38 4 59 42 45 76 28 25 26 75-3 99-49 41-153 43-197-3Z"/>
               <path class="monster-line" d="M47 236C17 197 31 146 65 121 52 83 79 47 116 50c23-30 72-22 86 14 38 4 59 42 45 76 28 25 26 75-3 99-49 41-153 43-197-3Z"/>
@@ -88,7 +105,7 @@
             </svg>
           </button>
 
-          <button class="monster monster-four" type="button" data-message="MAKE ROOM FOR STRANGE IDEAS." aria-label="Wake the smiling mushroom monster">
+          <button class="monster monster-four" type="button" data-creature-id="bethany" data-name="BETHANY" data-message="MAKE ROOM FOR STRANGE IDEAS." aria-label="Discover Bethany, the smiling mushroom monster" aria-pressed="false">
             <svg viewBox="0 0 300 300" role="img" aria-hidden="true">
               <path class="monster-fill" d="M35 126C43 68 92 36 151 37c60 1 108 35 115 91-40 17-80 23-116 22-40 1-77-7-115-24Z"/>
               <path class="monster-line" d="M35 126C43 68 92 36 151 37c60 1 108 35 115 91-40 17-80 23-116 22-40 1-77-7-115-24Z"/>
@@ -102,13 +119,28 @@
               <circle class="spot" cx="95" cy="88" r="21"/><circle class="spot" cx="164" cy="72" r="17"/><circle class="spot" cx="218" cy="104" r="20"/>
             </svg>
           </button>
+
+          <button class="monster monster-five secret-creature" type="button" data-creature-id="cherry" data-name="CHERRY" data-message="YOU FOUND THE HEART OF THE STUDIO." aria-label="Discover Cherry, the secret twin creature" aria-pressed="false" aria-hidden="true" tabindex="-1">
+            <svg viewBox="0 0 280 280" role="img" aria-hidden="true">
+              <path class="monster-line" d="M137 92c3-43 25-66 65-70M143 91c-25-34-53-44-87-32M191 23c-2 22 8 35 31 39-1-25-12-38-31-39Z" />
+              <path class="monster-fill" d="M43 163c0-51 35-82 79-75 31 5 49 32 45 70-4 47-29 79-67 84-34 5-57-31-57-79Z" />
+              <path class="monster-line" d="M43 163c0-51 35-82 79-75 31 5 49 32 45 70-4 47-29 79-67 84-34 5-57-31-57-79Z" />
+              <path class="monster-fill" d="M131 158c3-48 37-76 79-66 38 9 49 48 34 92-15 43-45 68-80 57-31-10-35-43-33-83Z" />
+              <path class="monster-line" d="M131 158c3-48 37-76 79-66 38 9 49 48 34 92-15 43-45 68-80 57-31-10-35-43-33-83Z" />
+              <ellipse class="eye-white" cx="105" cy="149" rx="25" ry="29" />
+              <ellipse class="eye-white" cx="194" cy="151" rx="25" ry="29" />
+              <circle class="eye-pupil" cx="105" cy="149" r="9" />
+              <circle class="eye-pupil" cx="194" cy="151" r="9" />
+              <path class="monster-line" d="M92 195c11 10 24 10 35 0M180 198c11 9 23 9 34-1" />
+            </svg>
+          </button>
         </div>
       </section>
 
       <section class="projects-section page-shell" aria-labelledby="projects-title">
         <div class="section-heading projects-heading">
           <p class="section-number">02 / SELECTED WORK</p>
-          <h2 id="projects-title">TWO PROJECTS.<br />TWO SCALES.</h2>
+          <h2 id="projects-title">THREE PROJECTS.<br />THREE SCALES.</h2>
         </div>
 
         <div class="project-list">
@@ -131,7 +163,24 @@
             <div class="project-meta">
               <span>02</span>
               <h3>Future Studio</h3>
-              <p>Week 4 · Spatial design</p>
+              <p>Final Project · Spatial design</p>
+              <span class="round-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <a class="project-card pattern-card" href="pattern-pop/week3.html">
+            <div class="project-image-wrap pattern-preview" role="img" aria-label="Pattern Pop browser game with colorful geometric shapes">
+              <span class="preview-kicker">Final game · 11 progressive levels</span>
+              <strong><span>PATTERN</span><span>POP<i>●</i></span></strong>
+              <span class="preview-shape preview-circle" aria-hidden="true"></span>
+              <span class="preview-shape preview-triangle" aria-hidden="true"></span>
+              <span class="preview-shape preview-square" aria-hidden="true"></span>
+              <span class="preview-enter">Enter the world <i aria-hidden="true">→</i></span>
+            </div>
+            <div class="project-meta">
+              <span>03</span>
+              <h3>Pattern Pop</h3>
+              <p>Finished browser game · Interaction design</p>
               <span class="round-arrow" aria-hidden="true">↗</span>
             </div>
           </a>
